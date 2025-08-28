@@ -125,7 +125,7 @@ mdurl==0.1.2
 ujson==5.8.0
 milvus-lite==2.5.1
 pymilvus==2.5.10
-ml-dtypes==0.3.2
+ml-dtypes==0.5.0
 mmh3==5.2.0
 mock==5.2.0
 more-itertools==10.7.0
